@@ -1,0 +1,33 @@
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 600px;
+}
+.kk{
+	background-color:Light Gray(0, 255, 8);
+	padding: 20px;
+	border-radius: 12px;
+	box-shadow: 0 4px 15px black;
+	width: 300px;
+	text-align: center;
+	color: black;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.info-label {
+	width: 200px;
+	display:inline-block;
+	color: black solid;
+}
+.kembali{
+    display: inline-block;
+    background-color: #007bff;
+    color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-top: 10px;
+    text-decoration: none;
+}
+.kembali:hover {
+    background-color: #0056b3
+}
